@@ -5,9 +5,11 @@ import '@mantine/notifications/styles.css';
 
 import { MantineProvider } from '@mantine/core';
 import { ModalsProvider } from '@mantine/modals';
+import { HomePage } from './Pages/Home.page';
+import { theme } from './theme';
 
 export default function App() {
-  return <MantineProvider>
-    <ModalsProvider>{<p>Yay</p>}</ModalsProvider>
+  return <MantineProvider theme={theme}>
+    <ModalsProvider><HomePage/></ModalsProvider>
   </MantineProvider>;
 }
